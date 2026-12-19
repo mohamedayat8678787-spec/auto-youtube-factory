@@ -1,0 +1,18 @@
+
+name: Auto YouTube Factory
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 * * 1"
+
+jobs:
+  factory:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start factory
+        run: |
+          echo "AUTO YOUTUBE FACTORY"
+          echo "Automation system is online."
+          echo "Channel language: English"
+          echo "Next stage: Video production"
